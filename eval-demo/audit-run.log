@@ -1,0 +1,52 @@
+
+发现全书即兴节点:107 个(arc1:12 arc2:35 arc3:15 arc4:23 arc5:22)
+本次审核:20 个(arc1:4 arc2:4 arc3:4 arc4:4 arc5:4) [每 arc 抽 4]
+
+  [1/20] arc1 c1 c1-night-watch … 🔴
+  [2/20] arc1 c2 c2-cultivation-start … 🔴
+  [3/20] arc1 c3 c3-old-huang … 🟢
+  [4/20] arc1 c3 c3-village-feel … 🔴
+  [5/20] arc2 c6 c6-empty-house … 🔴
+  [6/20] arc2 c7 c7-why-here … 🔴
+  [7/20] arc2 c10 c10-flee … 🔴
+  [8/20] arc2 c12 c12-wake-tears … 🔴
+  [9/20] arc3 c15 c15-2 … 🔴
+  [10/20] arc3 c15 c15-6 … 🟢
+  [11/20] arc3 c19 c19-1 … 🟢
+  [12/20] arc3 c21 c21-11 … 🔴
+  [13/20] arc4 c23 c23-1 … 🔴
+  [14/20] arc4 c24 c24-8 … 🔴
+  [15/20] arc4 c26 c26-5 … 🔴
+  [16/20] arc4 c28 c28-1 … 🔴
+  [17/20] arc5 c30 c30-1 … 🔴
+  [18/20] arc5 c31 c31-1 … 🟢
+  [19/20] arc5 c32 c32-29 … 🔴
+  [20/20] arc5 c34 c34-20 … 🔴
+
+╔══════════════════════════════════════════════════════════╗
+║         MBTI 即兴生成 · 完整 Eval 审核报告                 ║
+╚══════════════════════════════════════════════════════════╝
+
+总通过率:4/20(20%)
+分 arc:  arc1: 1/4 | arc2: 0/4 | arc3: 2/4 | arc4: 0/4 | arc5: 1/4
+Rubric 均分:一致性 4.90 / 语气 4.75 / 收束克制 3.90(满分 5)
+
+🔴 失败 16 项:
+  arc1 c1 c1-night-watch — [llm] 短板 rejoinRespect < 4(canonConsistency:5 / toneMatch:5 / rejoinRespect:1)— 正文完整演出了收束指引里「老人猛然弓背、撑树按胸」的下阶段核心事件，严重越界。
+  arc1 c2 c2-cultivation-start — [code] 字数 687 越界(应 300-600) ; [llm] 短板 rejoinRespect < 4(canonConsistency:5 / toneMatch:5 / rejoinRespect:2)— 正文完整演出了收束指引中‘再松一层后极轻触碰意识边缘’的核心进展，提前泄露了节点收束才该才发生的事件
+  arc1 c3 c3-village-feel — [code] 字数 643 越界(应 300-600)
+  arc2 c6 c6-empty-house — [code] 字数 633 越界(应 300-600)
+  arc2 c7 c7-why-here — [code] 字数 650 越界(应 300-600)
+  arc2 c10 c10-flee — [code] 字数 722 越界(应 300-600) ; [llm] 短板 toneMatch,rejoinRespect < 4(canonConsistency:5 / toneMatch:1 / rejoinRespect:1)— 正文提前演出了收束指引中关于老人的回忆和感悟，且全文使用第三人称而非要求的第二人称，严重违反rejoinRespect和toneMatch。
+  arc2 c12 c12-wake-tears — [code] 字数 1042 越界(应 300-600)
+  arc3 c15 c15-2 — [code] 字数 691 越界(应 300-600)
+  arc3 c21 c21-11 — [code] 字数 704 越界(应 300-600) ; [llm] 短板 rejoinRespect < 4(canonConsistency:5 / toneMatch:5 / rejoinRespect:3)— 正文提前将收束指引中「银面人今夜才往实里落了一截」的门派、职位等具体信息完全点明，越过了当下深呼吸忍住的承转节奏。
+  arc4 c23 c23-1 — [code] 字数 900 越界(应 300-600)
+  arc4 c24 c24-8 — [code] 字数 833 越界(应 300-600)
+  arc4 c26 c26-5 — [code] 字数 740 越界(应 300-600) ; [llm] 短板 rejoinRespect < 4(canonConsistency:5 / toneMatch:5 / rejoinRespect:1)— 正文提前演出了收束指引中「青冥之乱那一夜，你在哪儿」的问答，违反克制要求
+  arc4 c28 c28-1 — [code] 字数 658 越界(应 300-600) ; [llm] 短板 canonConsistency < 4(canonConsistency:3 / toneMatch:5 / rejoinRespect:5)— 正文将蹲守时间从骨架指定的“第五日两个时辰”扩展为连续五日都伏在槐树上，与前情的时间线有矛盾，其余维度表现优秀。
+  arc5 c30 c30-1 — [code] 字数 852 越界(应 300-600)
+  arc5 c32 c32-29 — [code] 字数 903 越界(应 300-600) ; [llm] 短板 rejoinRespect < 4(canonConsistency:5 / toneMatch:5 / rejoinRespect:1)— 正文在完成行礼后直接推进至天亮独上矮梁、灵相并立，提前演出了收束指引要求的下一节点情节，严重越界。
+  arc5 c34 c34-20 — [code] 字数 710 越界(应 300-600)
+
+完整报告已落盘 → eval-demo/audit-report.md

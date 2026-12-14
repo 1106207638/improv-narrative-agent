@@ -1,0 +1,38 @@
+
+发现全书即兴节点:107 个(arc1:12 arc2:35 arc3:15 arc4:23 arc5:22)
+本次审核:20 个(arc1:4 arc2:4 arc3:4 arc4:4 arc5:4) [每 arc 抽 4]
+
+  [1/20] arc1 c1 c1-night-watch … 🟢
+  [2/20] arc1 c2 c2-cultivation-start … 🟢
+  [3/20] arc1 c3 c3-old-huang … 🟢
+  [4/20] arc1 c3 c3-village-feel … 🟢
+  [5/20] arc2 c6 c6-empty-house … 🟢
+  [6/20] arc2 c7 c7-why-here … 🟢
+  [7/20] arc2 c10 c10-flee … 🟢
+  [8/20] arc2 c12 c12-wake-tears … 🟢
+  [9/20] arc3 c15 c15-2 … 🟢
+  [10/20] arc3 c15 c15-6 … 🟢
+  [11/20] arc3 c19 c19-1 … 🟢
+  [12/20] arc3 c21 c21-11 … 🟢
+  [13/20] arc4 c23 c23-1 … 🟢
+  [14/20] arc4 c24 c24-8 … 🟢
+  [15/20] arc4 c26 c26-5 … 🟢
+  [16/20] arc4 c28 c28-1 … 🟢
+  [17/20] arc5 c30 c30-1 … 🟢
+  [18/20] arc5 c31 c31-1 … 🟢
+  [19/20] arc5 c32 c32-29 … 🔴
+  [20/20] arc5 c34 c34-20 … 🟢
+
+╔══════════════════════════════════════════════════════════╗
+║         MBTI 即兴生成 · 完整 Eval 审核报告                 ║
+╚══════════════════════════════════════════════════════════╝
+
+总通过率:19/20(95%)
+分 arc:  arc1: 4/4 | arc2: 4/4 | arc3: 4/4 | arc4: 4/4 | arc5: 3/4
+Rubric 均分:一致性 5.00 / 语气 5.00 / 收束克制 4.85(满分 5)
+
+🔴 失败 1 项:
+  arc5 c32 c32-29 — [llm] 短板 rejoinRespect < 4(canonConsistency:5 / toneMatch:5 / rejoinRespect:2)— 结尾让‘身侧剑灵相随一同朝山无声立住’完全复现了收束指引中‘天亮透时走到矮梁上剑灵相伴朝山’的核心意象，提前泄露了下一节点才该出现的静默陪伴场景。
+
+完整报告已落盘 → eval-demo/audit-report.md
+(已清除 .eval-pending)
