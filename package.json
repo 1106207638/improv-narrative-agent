@@ -1,0 +1,25 @@
+{
+  "name": "improv-narrative-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Function Calling 即兴叙事 Agent：步数与工具预算、确定性终检、三层评测",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json",
+    "eval:offline": "tsx eval-demo/run.mts",
+    "eval:live": "tsx --env-file=agent-lab/.env eval-demo/run.mts --live",
+    "eval:audit": "tsx --env-file=agent-lab/.env eval-demo/audit.mts",
+    "improv": "tsx --env-file=agent-lab/.env agent-lab/run.ts --improv"
+  },
+  "devDependencies": {
+    "@types/node": "20.11.30",
+    "tsx": "^4.22.3",
+    "typescript": "5.4.3",
+    "vitest": "1.4.0"
+  },
+  "engines": {
+    "node": ">=20.6"
+  }
+}
